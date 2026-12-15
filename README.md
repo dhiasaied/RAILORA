@@ -10,29 +10,6 @@ React 19 · Vite 6 · Three.js · React Three Fiber · Drei · GSAP · Lenis · 
 
 ---
 
-## Table of Contents
-
-- [Overview](#overview)
-- [Project Objectives](#project-objectives)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [UI/UX Design](#uiux-design)
-- [Project Architecture](#project-architecture)
-- [Installation](#installation)
-- [Getting Started](#getting-started)
-- [Project Structure](#project-structure)
-- [Configuration](#configuration)
-- [Screenshots & Preview](#screenshots--preview)
-- [Video Presentation](#video-presentation)
-- [Performance & Optimization](#performance--optimization)
-- [Responsive Design](#responsive-design)
-- [Security](#security)
-- [Future Improvements](#future-improvements)
-- [Author](#author)
-- [License](#license)
-
----
-
 ## Overview
 
 RAILORA is a single-page web experience that presents the Tunis ↔ Annaba international rail line through a real-time 3D scene. A crimson diesel locomotive and three passenger coaches run through a sunlit desert landscape, and the page tells the story of the journey as the visitor scrolls: the engine, the route, the classes on board, the timetable and, finally, the booking.
@@ -262,18 +239,11 @@ RAILORA needs no environment variables, API keys or backend services. Everything
 
 ## Screenshots & Preview
 
-No screenshots are included in the repository yet. To preview the project, run it locally:
-
-```bash
-npm install
-npm run dev
-```
-
-To add screenshots, place them in a `docs/` folder and reference them here, for example `![Hero](docs/hero.png)`.
+Screenshots have not been added to this repository yet. To preview the project, run it locally as described in [Getting Started](#getting-started).
 
 ## Video Presentation
 
-No video presentation is included in the repository yet. A screen recording of the scroll journey and the booking flow can be linked here once it is available.
+No video presentation is currently available for this project.
 
 ## Performance & Optimization
 
@@ -327,18 +297,12 @@ Other details:
 
 ## Author
 
-**Dhia Eddine Saied**
+**Dhia Eddine Saied** - Full Stack Developer and UI/UX Designer
+
+- GitHub: [@dhiasaied](https://github.com/dhiasaied)
+- LinkedIn: [saied-dhia](https://www.linkedin.com/in/saied-dhia/)
+- TikTok: [@devdhia](https://www.tiktok.com/@devdhia)
 
 ## License
 
-© 2026 Dhia Eddine Saied. All rights reserved.
-
-No open-source license has been specified for this project.
-
----
-
-<div align="center">
-
-© 2026 Dhia Eddine Saied
-
-</div>
+© Dhia Eddine Saied — All Rights Reserved.
